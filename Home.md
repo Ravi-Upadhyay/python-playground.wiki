@@ -9,5 +9,10 @@ ___
 - [Todo list]()
 ___
 
+## Mind Map
+
+![Python Mind Map](https://github.com/Ravi-Upadhyay/python-playground/blob/main/resources/draw.io/Python_MindMap-MainPage.jpg)
+
+___
 
 ## Todo List
